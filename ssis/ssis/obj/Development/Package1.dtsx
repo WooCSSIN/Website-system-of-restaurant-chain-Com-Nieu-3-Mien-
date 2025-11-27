@@ -1,0 +1,2467 @@
+<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="11/19/2025 2:06:55 PM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="DESKTOP-N3BIJHU"
+  DTS:CreatorName="DESKTOP-N3BIJHU\lehongdinh"
+  DTS:DTSID="{680A74B2-3E95-424E-9A0A-6B512CDAABF2}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="16.0.5685.2"
+  DTS:LocaleID="1066"
+  DTS:ObjectName="Package1"
+  DTS:PackageType="5"
+  DTS:VersionBuild="3"
+  DTS:VersionGUID="{8894B42B-80A5-47D8-B3ED-E038B2686EFC}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[DESKTOP-N3BIJHU\DEVELOP.BWF_FULL2]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{2AEF9232-ED87-49F7-86B6-ACFC2503BE2E}"
+      DTS:ObjectName="DESKTOP-N3BIJHU\DEVELOP.BWF_FULL2">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=DESKTOP-N3BIJHU\DEVELOP;User ID=;Initial Catalog=BWF_FULL2;Provider=MSOLEDBSQL.1;Persist Security Info=False;Integrated Security=SSPI;Initial File Name=;Server SPN=;Authentication=;Access Token=;Application Name=SSIS-Package1-{2AEF9232-ED87-49F7-86B6-ACFC2503BE2E}DESKTOP-N3BIJHU\DEVELOP.BWF_FULL2;Auto Translate=False;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Flat File Connection Manager 3]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{D909FC72-1453-40FB-95E9-C5D6AE08DF86}"
+      DTS:ObjectName="Flat File Connection Manager 3">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1066"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="65001"
+          DTS:ConnectionString="C:\Users\lehongdinh\Downloads\data kaggle badmintont\bwf_for_sql_pairs.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="﻿uid"
+              DTS:DTSID="{0531A212-4DC3-420F-9DDD-B237BF6C2954}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="date"
+              DTS:DTSID="{58FAD1F6-F9F2-4A83-94AB-EED377C1D765}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="draw"
+              DTS:DTSID="{EE5130ED-8A12-4893-9FD2-170286EDD21C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="country_code"
+              DTS:DTSID="{A04C4A4F-2B11-4912-8F3D-B30EBFBB65A9}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="player_id"
+              DTS:DTSID="{034AA907-93EB-45A4-8A58-3E5A6E835A90}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="player_name"
+              DTS:DTSID="{2C2B8DFB-B4C5-4076-A7FC-0BBF30ABF38C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="player2_id"
+              DTS:DTSID="{FE82C6E9-19B8-4EF5-9927-CBD8AA1E800D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="player2_name"
+              DTS:DTSID="{0E7740F5-974A-433F-9720-2F5E36A96235}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="rank"
+              DTS:DTSID="{C0B43F1E-531D-4AA7-886C-9D9057FEE296}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="points"
+              DTS:DTSID="{422597DF-F259-48BC-AA1D-0BC7A9D7FB4B}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="tournaments_played"
+              DTS:DTSID="{9444B010-98A1-4B22-9486-6F50F1874DC9}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[localhost\SQLEXPRESS01.BWF_FULL2]"
+      DTS:CreationName="OLEDB"
+      DTS:DTSID="{AE4E7690-322A-4728-8F30-5AE2C4450F64}"
+      DTS:ObjectName="localhost\SQLEXPRESS01.BWF_FULL2">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:ConnectRetryCount="1"
+          DTS:ConnectRetryInterval="5"
+          DTS:ConnectionString="Data Source=localhost\SQLEXPRESS01;User ID=;Initial Catalog=BWF_FULL2;Provider=MSOLEDBSQL.1;Persist Security Info=False;Integrated Security=SSPI;Initial File Name=;Server SPN=;Authentication=;Access Token=;Auto Translate=False;" />
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\INSERT FACT"
+      DTS:CreationName="Microsoft.Pipeline"
+      DTS:Description="Data Flow Task"
+      DTS:DTSID="{804fe0e7-dcc9-4904-a799-488e01e11f1b}"
+      DTS:ExecutableType="Microsoft.Pipeline"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="INSERT FACT"
+      DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <pipeline
+          version="1">
+          <components>
+            <component
+              refId="Package\INSERT FACT\Aggregate"
+              componentClassID="Microsoft.Aggregate"
+              contactInfo="Aggregate;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;3"
+              description="Aggregates data with functions such as Average, Sum, Count, Max, and Min. For example, group data to compute the sum of sales per product or the average visits per day."
+              name="Aggregate"
+              version="3">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the approximate number of group by keys that the aggregation produces. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no KeyScale value is used."
+                  name="KeyScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the exact number of group by keys that the aggregation produces. If a KeyScale value is specified, the value in Keys takes precedence."
+                  name="Keys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the approximate number of distinct values in a column that the aggregation counts distinctly. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no CountDistinctScale value is used."
+                  name="CountDistinctScale"
+                  typeConverter="KeyScaleType">0</property>
+                <property
+                  dataType="System.Null"
+                  description="Specifies the exact number of distinct values in a column that the aggregation counts distinctly. If a CountDistinctScale value is specified, the value in CountDistinctKeys takes precedence."
+                  name="CountDistinctKeys" />
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the percentage by which memory can be extended during the aggregation. Valid values are between 1 and 100."
+                  name="AutoExtendFactor">25</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\INSERT FACT\Aggregate.Inputs[Aggregate Input 1]"
+                  name="Aggregate Input 1">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\INSERT FACT\Aggregate.Inputs[Aggregate Input 1].Columns[Player_SK]"
+                      cachedDataType="i4"
+                      cachedName="Player_SK"
+                      lineageId="Package\INSERT FACT\player.Outputs[Lookup Match Output].Columns[Player_SK]" />
+                    <inputColumn
+                      refId="Package\INSERT FACT\Aggregate.Inputs[Aggregate Input 1].Columns[draw_SK]"
+                      cachedDataType="i4"
+                      cachedName="draw_SK"
+                      lineageId="Package\INSERT FACT\draw.Outputs[Lookup Match Output].Columns[draw_SK]" />
+                    <inputColumn
+                      refId="Package\INSERT FACT\Aggregate.Inputs[Aggregate Input 1].Columns[country_SK]"
+                      cachedDataType="i4"
+                      cachedName="country_SK"
+                      lineageId="Package\INSERT FACT\country.Outputs[Lookup Match Output].Columns[country_SK]" />
+                    <inputColumn
+                      refId="Package\INSERT FACT\Aggregate.Inputs[Aggregate Input 1].Columns[date_SK]"
+                      cachedDataType="i4"
+                      cachedName="date_SK"
+                      lineageId="Package\INSERT FACT\date.Outputs[Lookup Match Output].Columns[date_SK]" />
+                    <inputColumn
+                      refId="Package\INSERT FACT\Aggregate.Inputs[Aggregate Input 1].Columns[rank]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="rank"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[rank]" />
+                    <inputColumn
+                      refId="Package\INSERT FACT\Aggregate.Inputs[Aggregate Input 1].Columns[points]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="points"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[points]" />
+                    <inputColumn
+                      refId="Package\INSERT FACT\Aggregate.Inputs[Aggregate Input 1].Columns[tournaments_played]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="tournaments_played"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[tournaments_played]" />
+                    <inputColumn
+                      refId="Package\INSERT FACT\Aggregate.Inputs[Aggregate Input 1].Columns[﻿uid]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="﻿uid"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[﻿uid]" />
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1]"
+                  name="Aggregate Output 1">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the approximate number of group by keys that the aggregation produces. Low indicates 500,000 key values, Medium indicates 5 million key values, and High indicates more than 25 million key values. Unspecified indicates no KeyScale value is used."
+                      name="KeyScale"
+                      typeConverter="KeyScaleType">0</property>
+                    <property
+                      dataType="System.Null"
+                      description="Specifies the exact number of group by keys that the aggregation produces. If a KeyScale value is specified, the value in Keys takes precedence."
+                      name="Keys" />
+                  </properties>
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[Player_SK]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[Player_SK]"
+                      name="Player_SK">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\INSERT FACT\player.Outputs[Lookup Match Output].Columns[Player_SK]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[draw_SK]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[draw_SK]"
+                      name="draw_SK">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\INSERT FACT\draw.Outputs[Lookup Match Output].Columns[draw_SK]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[country_SK]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[country_SK]"
+                      name="country_SK">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\INSERT FACT\country.Outputs[Lookup Match Output].Columns[country_SK]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[date_SK]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[date_SK]"
+                      name="date_SK">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\INSERT FACT\date.Outputs[Lookup Match Output].Columns[date_SK]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[rank]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[rank]"
+                      name="rank">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[rank]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[points]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[points]"
+                      name="points">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[points]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[tournaments_played]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[tournaments_played]"
+                      name="tournaments_played">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[tournaments_played]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[﻿uid]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[﻿uid]"
+                      name="﻿uid">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the ID of the input column used in the aggregation."
+                          name="AggregationColumnId">#{Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[﻿uid]}</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the type of aggregation."
+                          name="AggregationType"
+                          typeConverter="AggregationType">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Indicates whether the column requires special handling because it may contain oversized data or it requires precision beyond a float data type."
+                          name="IsBig">1</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the string comparison options."
+                          name="AggregationComparisonFlags">0</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\INSERT FACT\country"
+              componentClassID="Microsoft.Lookup"
+              contactInfo="Lookup;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;6"
+              description="Joins additional columns to the data flow by looking up values in a table. For example, join to the 'employee id' column the employees table to get 'hire date' and 'employee name'. We recommend this transformation when the lookup table can fit into memory."
+              name="country"
+              usesDispositions="true"
+              version="6">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifies the SQL statement that generates the lookup table."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from [dbo].[DIM_COUNTRY]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies a SQL statement that uses parameters to generate the lookup table."
+                  expressionType="Notify"
+                  name="SqlCommandParam"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from (select * from [dbo].[DIM_COUNTRY]) [refTable]
+where [refTable].[country_code] = ?</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the type of connection used to access the reference dataset."
+                  name="ConnectionType"
+                  typeConverter="LookupConnectionType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the cache type of the lookup table."
+                  name="CacheType"
+                  typeConverter="CacheType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies how the Lookup transformation handles rows without matching entries in the reference data set."
+                  name="NoMatchBehavior"
+                  typeConverter="LookupNoMatchBehavior">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the percentage of the cache that is allocated for rows with no matching entries in the reference dataset."
+                  name="NoMatchCachePercentage">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Maximum Memory Usage for Reference Cache on a 32 bit platform."
+                  name="MaxMemoryUsage">25</property>
+                <property
+                  dataType="System.Int64"
+                  description="Maximum Memory Usage for Reference Cache on a 64 bit platform."
+                  name="MaxMemoryUsage64">25</property>
+                <property
+                  dataType="System.String"
+                  description="Indicates whether to reference metadata in an XML format."
+                  name="ReferenceMetadataXml">&lt;referenceMetadata&gt;&lt;referenceColumns&gt;&lt;referenceColumn name="country_SK" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="country_code" dataType="DT_WSTR" length="50" precision="0" scale="0" codePage="0"/&gt;&lt;/referenceColumns&gt;&lt;/referenceMetadata&gt;</property>
+                <property
+                  containsID="true"
+                  dataType="System.String"
+                  description="Specifies the list of lineage identifiers that map to the parameters that the SQL statement in the SQLCommand property uses. Entries in the list are separated by semicolons."
+                  name="ParameterMap">#{Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[country_code]};</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1258</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Determines whether duplicate keys in the reference data should be treated as errors when full cache mode is used."
+                  name="TreatDuplicateKeysAsError">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\INSERT FACT\country.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[DESKTOP-N3BIJHU\DEVELOP.BWF_FULL2]"
+                  connectionManagerRefId="Package.ConnectionManagers[DESKTOP-N3BIJHU\DEVELOP.BWF_FULL2]"
+                  description="Connection manager used to access lookup data."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\INSERT FACT\country.Inputs[Lookup Input]"
+                  name="Lookup Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\INSERT FACT\country.Inputs[Lookup Input].Columns[country_code]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="country_code"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[country_code]">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table that a column joins."
+                          name="JoinToReferenceColumn">country_code</property>
+                        <property
+                          dataType="System.Null"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn" />
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\INSERT FACT\country.Outputs[Lookup Match Output]"
+                  errorOrTruncationOperation="Lookup"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="Lookup Match Output"
+                  synchronousInputId="Package\INSERT FACT\country.Inputs[Lookup Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\INSERT FACT\country.Outputs[Lookup Match Output].Columns[country_SK]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Copy Column"
+                      lineageId="Package\INSERT FACT\country.Outputs[Lookup Match Output].Columns[country_SK]"
+                      name="country_SK"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn">country_SK</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\INSERT FACT\country.Outputs[Lookup No Match Output]"
+                  description="The Lookup output that handles rows with no matching entries in the reference dataset. Use this output when the NoMatchBehavior property is set to &quot;Send rows with no matching entries to the no match output.&quot;"
+                  exclusionGroup="1"
+                  name="Lookup No Match Output"
+                  synchronousInputId="Package\INSERT FACT\country.Inputs[Lookup Input]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\INSERT FACT\country.Outputs[Lookup Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Lookup Error Output"
+                  synchronousInputId="Package\INSERT FACT\country.Inputs[Lookup Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\INSERT FACT\country.Outputs[Lookup Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\country.Outputs[Lookup Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\INSERT FACT\country.Outputs[Lookup Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\country.Outputs[Lookup Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\INSERT FACT\date"
+              componentClassID="Microsoft.Lookup"
+              contactInfo="Lookup;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;6"
+              description="Joins additional columns to the data flow by looking up values in a table. For example, join to the 'employee id' column the employees table to get 'hire date' and 'employee name'. We recommend this transformation when the lookup table can fit into memory."
+              name="date"
+              usesDispositions="true"
+              version="6">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifies the SQL statement that generates the lookup table."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from [dbo].[DIM_DATE]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies a SQL statement that uses parameters to generate the lookup table."
+                  expressionType="Notify"
+                  name="SqlCommandParam"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from (select * from [dbo].[DIM_DATE]) [refTable]
+where [refTable].[date_value] = ?</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the type of connection used to access the reference dataset."
+                  name="ConnectionType"
+                  typeConverter="LookupConnectionType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the cache type of the lookup table."
+                  name="CacheType"
+                  typeConverter="CacheType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies how the Lookup transformation handles rows without matching entries in the reference data set."
+                  name="NoMatchBehavior"
+                  typeConverter="LookupNoMatchBehavior">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the percentage of the cache that is allocated for rows with no matching entries in the reference dataset."
+                  name="NoMatchCachePercentage">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Maximum Memory Usage for Reference Cache on a 32 bit platform."
+                  name="MaxMemoryUsage">25</property>
+                <property
+                  dataType="System.Int64"
+                  description="Maximum Memory Usage for Reference Cache on a 64 bit platform."
+                  name="MaxMemoryUsage64">25</property>
+                <property
+                  dataType="System.String"
+                  description="Indicates whether to reference metadata in an XML format."
+                  name="ReferenceMetadataXml">&lt;referenceMetadata&gt;&lt;referenceColumns&gt;&lt;referenceColumn name="date_SK" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="date_value" dataType="DT_WSTR" length="50" precision="0" scale="0" codePage="0"/&gt;&lt;/referenceColumns&gt;&lt;/referenceMetadata&gt;</property>
+                <property
+                  containsID="true"
+                  dataType="System.String"
+                  description="Specifies the list of lineage identifiers that map to the parameters that the SQL statement in the SQLCommand property uses. Entries in the list are separated by semicolons."
+                  name="ParameterMap">#{Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[date]};</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1258</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Determines whether duplicate keys in the reference data should be treated as errors when full cache mode is used."
+                  name="TreatDuplicateKeysAsError">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\INSERT FACT\date.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[DESKTOP-N3BIJHU\DEVELOP.BWF_FULL2]"
+                  connectionManagerRefId="Package.ConnectionManagers[DESKTOP-N3BIJHU\DEVELOP.BWF_FULL2]"
+                  description="Connection manager used to access lookup data."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\INSERT FACT\date.Inputs[Lookup Input]"
+                  name="Lookup Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\INSERT FACT\date.Inputs[Lookup Input].Columns[date]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="date"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[date]">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table that a column joins."
+                          name="JoinToReferenceColumn">date_value</property>
+                        <property
+                          dataType="System.Null"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn" />
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\INSERT FACT\date.Outputs[Lookup Match Output]"
+                  errorOrTruncationOperation="Lookup"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="Lookup Match Output"
+                  synchronousInputId="Package\INSERT FACT\date.Inputs[Lookup Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\INSERT FACT\date.Outputs[Lookup Match Output].Columns[date_SK]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Copy Column"
+                      lineageId="Package\INSERT FACT\date.Outputs[Lookup Match Output].Columns[date_SK]"
+                      name="date_SK"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn">date_SK</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\INSERT FACT\date.Outputs[Lookup No Match Output]"
+                  description="The Lookup output that handles rows with no matching entries in the reference dataset. Use this output when the NoMatchBehavior property is set to &quot;Send rows with no matching entries to the no match output.&quot;"
+                  exclusionGroup="1"
+                  name="Lookup No Match Output"
+                  synchronousInputId="Package\INSERT FACT\date.Inputs[Lookup Input]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\INSERT FACT\date.Outputs[Lookup Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Lookup Error Output"
+                  synchronousInputId="Package\INSERT FACT\date.Inputs[Lookup Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\INSERT FACT\date.Outputs[Lookup Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\date.Outputs[Lookup Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\INSERT FACT\date.Outputs[Lookup Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\date.Outputs[Lookup Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\INSERT FACT\draw"
+              componentClassID="Microsoft.Lookup"
+              contactInfo="Lookup;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;6"
+              description="Joins additional columns to the data flow by looking up values in a table. For example, join to the 'employee id' column the employees table to get 'hire date' and 'employee name'. We recommend this transformation when the lookup table can fit into memory."
+              name="draw"
+              usesDispositions="true"
+              version="6">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifies the SQL statement that generates the lookup table."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from [dbo].[DIM_DRAW]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies a SQL statement that uses parameters to generate the lookup table."
+                  expressionType="Notify"
+                  name="SqlCommandParam"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from (select * from [dbo].[DIM_DRAW]) [refTable]
+where [refTable].[draw] = ?</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the type of connection used to access the reference dataset."
+                  name="ConnectionType"
+                  typeConverter="LookupConnectionType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the cache type of the lookup table."
+                  name="CacheType"
+                  typeConverter="CacheType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies how the Lookup transformation handles rows without matching entries in the reference data set."
+                  name="NoMatchBehavior"
+                  typeConverter="LookupNoMatchBehavior">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the percentage of the cache that is allocated for rows with no matching entries in the reference dataset."
+                  name="NoMatchCachePercentage">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Maximum Memory Usage for Reference Cache on a 32 bit platform."
+                  name="MaxMemoryUsage">25</property>
+                <property
+                  dataType="System.Int64"
+                  description="Maximum Memory Usage for Reference Cache on a 64 bit platform."
+                  name="MaxMemoryUsage64">25</property>
+                <property
+                  dataType="System.String"
+                  description="Indicates whether to reference metadata in an XML format."
+                  name="ReferenceMetadataXml">&lt;referenceMetadata&gt;&lt;referenceColumns&gt;&lt;referenceColumn name="draw_SK" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="draw" dataType="DT_WSTR" length="50" precision="0" scale="0" codePage="0"/&gt;&lt;/referenceColumns&gt;&lt;/referenceMetadata&gt;</property>
+                <property
+                  containsID="true"
+                  dataType="System.String"
+                  description="Specifies the list of lineage identifiers that map to the parameters that the SQL statement in the SQLCommand property uses. Entries in the list are separated by semicolons."
+                  name="ParameterMap">#{Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[draw]};</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1258</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Determines whether duplicate keys in the reference data should be treated as errors when full cache mode is used."
+                  name="TreatDuplicateKeysAsError">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\INSERT FACT\draw.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[DESKTOP-N3BIJHU\DEVELOP.BWF_FULL2]"
+                  connectionManagerRefId="Package.ConnectionManagers[DESKTOP-N3BIJHU\DEVELOP.BWF_FULL2]"
+                  description="Connection manager used to access lookup data."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\INSERT FACT\draw.Inputs[Lookup Input]"
+                  name="Lookup Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\INSERT FACT\draw.Inputs[Lookup Input].Columns[draw]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="draw"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[draw]">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table that a column joins."
+                          name="JoinToReferenceColumn">draw</property>
+                        <property
+                          dataType="System.Null"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn" />
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\INSERT FACT\draw.Outputs[Lookup Match Output]"
+                  errorOrTruncationOperation="Lookup"
+                  errorRowDisposition="FailComponent"
+                  exclusionGroup="1"
+                  name="Lookup Match Output"
+                  synchronousInputId="Package\INSERT FACT\draw.Inputs[Lookup Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\INSERT FACT\draw.Outputs[Lookup Match Output].Columns[draw_SK]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Copy Column"
+                      lineageId="Package\INSERT FACT\draw.Outputs[Lookup Match Output].Columns[draw_SK]"
+                      name="draw_SK"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn">draw_SK</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\INSERT FACT\draw.Outputs[Lookup No Match Output]"
+                  description="The Lookup output that handles rows with no matching entries in the reference dataset. Use this output when the NoMatchBehavior property is set to &quot;Send rows with no matching entries to the no match output.&quot;"
+                  exclusionGroup="1"
+                  name="Lookup No Match Output"
+                  synchronousInputId="Package\INSERT FACT\draw.Inputs[Lookup Input]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\INSERT FACT\draw.Outputs[Lookup Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Lookup Error Output"
+                  synchronousInputId="Package\INSERT FACT\draw.Inputs[Lookup Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\INSERT FACT\draw.Outputs[Lookup Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\draw.Outputs[Lookup Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\INSERT FACT\draw.Outputs[Lookup Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\draw.Outputs[Lookup Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\INSERT FACT\Flat File Source"
+              componentClassID="Microsoft.FlatFileSource"
+              contactInfo="Flat File Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Flat File Source"
+              localeId="1066"
+              name="Flat File Source"
+              usesDispositions="true"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Specifies whether zero-length columns are treated as null."
+                  name="RetainNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of an output column containing the file name. If no name is specified, no output column containing the file name will be generated."
+                  name="FileNameColumnName"></property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\INSERT FACT\Flat File Source.Connections[FlatFileConnection]"
+                  connectionManagerID="Package.ConnectionManagers[Flat File Connection Manager 3]"
+                  connectionManagerRefId="Package.ConnectionManagers[Flat File Connection Manager 3]"
+                  name="FlatFileConnection" />
+              </connections>
+              <outputs>
+                <output
+                  refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output]"
+                  name="Flat File Source Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[﻿uid]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[﻿uid]"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[﻿uid]"
+                      name="﻿uid"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[date]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[date]"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[date]"
+                      name="date"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[draw]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[draw]"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[draw]"
+                      name="draw"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[country_code]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[country_code]"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[country_code]"
+                      name="country_code"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[player_id]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[player_id]"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[player_id]"
+                      name="player_id"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[player_name]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[player_name]"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[player_name]"
+                      name="player_name"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[player2_id]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[player2_id]"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[player2_id]"
+                      name="player2_id"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[player2_name]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[player2_name]"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[player2_name]"
+                      name="player2_name"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[rank]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[rank]"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[rank]"
+                      name="rank"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[points]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[points]"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[points]"
+                      name="points"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[tournaments_played]"
+                      dataType="wstr"
+                      errorOrTruncationOperation="Conversion"
+                      errorRowDisposition="FailComponent"
+                      externalMetadataColumnId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[tournaments_played]"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[tournaments_played]"
+                      name="tournaments_played"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                          name="FastParse">false</property>
+                        <property
+                          dataType="System.Boolean"
+                          description="Indicates whether the data is in binary format."
+                          name="UseBinaryFormat">false</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[﻿uid]"
+                      dataType="wstr"
+                      length="50"
+                      name="﻿uid" />
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[date]"
+                      dataType="wstr"
+                      length="50"
+                      name="date" />
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[draw]"
+                      dataType="wstr"
+                      length="50"
+                      name="draw" />
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[country_code]"
+                      dataType="wstr"
+                      length="50"
+                      name="country_code" />
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[player_id]"
+                      dataType="wstr"
+                      length="50"
+                      name="player_id" />
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[player_name]"
+                      dataType="wstr"
+                      length="50"
+                      name="player_name" />
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[player2_id]"
+                      dataType="wstr"
+                      length="50"
+                      name="player2_id" />
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[player2_name]"
+                      dataType="wstr"
+                      length="50"
+                      name="player2_name" />
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[rank]"
+                      dataType="wstr"
+                      length="50"
+                      name="rank" />
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[points]"
+                      dataType="wstr"
+                      length="50"
+                      name="points" />
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[tournaments_played]"
+                      dataType="wstr"
+                      length="50"
+                      name="tournaments_played" />
+                  </externalMetadataColumns>
+                </output>
+                <output
+                  refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Error Output]"
+                  isErrorOut="true"
+                  name="Flat File Source Error Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      codePage="65001"
+                      dataType="text"
+                      description="Flat File Source Error Output Column"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                      name="Flat File Source Error Output Column" />
+                    <outputColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\INSERT FACT\OLE DB Destination"
+              componentClassID="Microsoft.OLEDBDestination"
+              contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+              description="OLE DB Destination"
+              name="OLE DB Destination"
+              usesDispositions="true"
+              version="4">
+              <properties>
+                <property
+                  dataType="System.Int32"
+                  description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                  name="CommandTimeout">0</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the name of the database object used to open a rowset."
+                  name="OpenRowset">[dbo].[FACT_RANKING]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies the variable that contains the name of the database object used to open a rowset."
+                  name="OpenRowsetVariable"></property>
+                <property
+                  dataType="System.String"
+                  description="The SQL command to be executed."
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1258</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Forces the use of the DefaultCodePage property value when describing character data."
+                  name="AlwaysUseDefaultCodePage">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the mode used to access the database."
+                  name="AccessMode"
+                  typeConverter="AccessMode">3</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepIdentity">false</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                  name="FastLoadKeepNulls">false</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                  name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                  name="FastLoadMaxInsertCommitSize">2147483647</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\INSERT FACT\OLE DB Destination.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[localhost\SQLEXPRESS01.BWF_FULL2]"
+                  connectionManagerRefId="Package.ConnectionManagers[localhost\SQLEXPRESS01.BWF_FULL2]"
+                  description="The OLE DB runtime connection used to access the database."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input]"
+                  errorOrTruncationOperation="Insert"
+                  errorRowDisposition="FailComponent"
+                  hasSideEffects="true"
+                  name="OLE DB Destination Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Player_SK]"
+                      cachedDataType="i4"
+                      cachedName="Player_SK"
+                      cachedSortKeyPosition="1"
+                      externalMetadataColumnId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Player_SK]"
+                      lineageId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[Player_SK]" />
+                    <inputColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[draw_SK]"
+                      cachedDataType="i4"
+                      cachedName="draw_SK"
+                      cachedSortKeyPosition="2"
+                      externalMetadataColumnId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[draw_SK]"
+                      lineageId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[draw_SK]" />
+                    <inputColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[country_SK]"
+                      cachedDataType="i4"
+                      cachedName="country_SK"
+                      cachedSortKeyPosition="3"
+                      externalMetadataColumnId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[country_SK]"
+                      lineageId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[country_SK]" />
+                    <inputColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[date_SK]"
+                      cachedDataType="i4"
+                      cachedName="date_SK"
+                      cachedSortKeyPosition="4"
+                      externalMetadataColumnId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[date_SK]"
+                      lineageId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[date_SK]" />
+                    <inputColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[rank]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="rank"
+                      cachedSortKeyPosition="5"
+                      externalMetadataColumnId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[rank]"
+                      lineageId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[rank]" />
+                    <inputColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[points]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="points"
+                      cachedSortKeyPosition="6"
+                      externalMetadataColumnId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[points]"
+                      lineageId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[points]" />
+                    <inputColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[tournaments_played]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="tournaments_played"
+                      cachedSortKeyPosition="7"
+                      externalMetadataColumnId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[tournaments_played]"
+                      lineageId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[tournaments_played]" />
+                    <inputColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[﻿uid]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="﻿uid"
+                      cachedSortKeyPosition="8"
+                      externalMetadataColumnId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[uid]"
+                      lineageId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[﻿uid]" />
+                  </inputColumns>
+                  <externalMetadataColumns
+                    isUsed="True">
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[fact_ID]"
+                      dataType="i4"
+                      name="fact_ID" />
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[uid]"
+                      dataType="wstr"
+                      length="255"
+                      name="uid" />
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Player_SK]"
+                      dataType="i4"
+                      name="Player_SK" />
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[country_SK]"
+                      dataType="i4"
+                      name="country_SK" />
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[date_SK]"
+                      dataType="i4"
+                      name="date_SK" />
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[draw_SK]"
+                      dataType="i4"
+                      name="draw_SK" />
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[rank]"
+                      dataType="wstr"
+                      length="50"
+                      name="rank" />
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[points]"
+                      dataType="wstr"
+                      length="50"
+                      name="points" />
+                    <externalMetadataColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[tournaments_played]"
+                      dataType="wstr"
+                      length="50"
+                      name="tournaments_played" />
+                  </externalMetadataColumns>
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\INSERT FACT\OLE DB Destination.Outputs[OLE DB Destination Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="OLE DB Destination Error Output"
+                  synchronousInputId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\INSERT FACT\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\INSERT FACT\player"
+              componentClassID="Microsoft.Lookup"
+              contactInfo="Lookup;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;6"
+              description="Joins additional columns to the data flow by looking up values in a table. For example, join to the 'employee id' column the employees table to get 'hire date' and 'employee name'. We recommend this transformation when the lookup table can fit into memory."
+              name="player"
+              usesDispositions="true"
+              version="6">
+              <properties>
+                <property
+                  dataType="System.String"
+                  description="Specifies the SQL statement that generates the lookup table."
+                  expressionType="Notify"
+                  name="SqlCommand"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from [dbo].[DIM_PLAYER]</property>
+                <property
+                  dataType="System.String"
+                  description="Specifies a SQL statement that uses parameters to generate the lookup table."
+                  expressionType="Notify"
+                  name="SqlCommandParam"
+                  UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor">select * from (select * from [dbo].[DIM_PLAYER]) [refTable]
+where [refTable].[Country_Code] = ? and [refTable].[Player_ID] = ? and [refTable].[Player_Name] = ? and [refTable].[Player_ID_2] = ? and [refTable].[Player_Name_2] = ?</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the type of connection used to access the reference dataset."
+                  name="ConnectionType"
+                  typeConverter="LookupConnectionType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the cache type of the lookup table."
+                  name="CacheType"
+                  typeConverter="CacheType">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies how the Lookup transformation handles rows without matching entries in the reference data set."
+                  name="NoMatchBehavior"
+                  typeConverter="LookupNoMatchBehavior">1</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the percentage of the cache that is allocated for rows with no matching entries in the reference dataset."
+                  name="NoMatchCachePercentage">0</property>
+                <property
+                  dataType="System.Int32"
+                  description="Maximum Memory Usage for Reference Cache on a 32 bit platform."
+                  name="MaxMemoryUsage">25</property>
+                <property
+                  dataType="System.Int64"
+                  description="Maximum Memory Usage for Reference Cache on a 64 bit platform."
+                  name="MaxMemoryUsage64">25</property>
+                <property
+                  dataType="System.String"
+                  description="Indicates whether to reference metadata in an XML format."
+                  name="ReferenceMetadataXml">&lt;referenceMetadata&gt;&lt;referenceColumns&gt;&lt;referenceColumn name="Player_SK" dataType="DT_I4" length="0" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="Player_ID" dataType="DT_WSTR" length="50" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="Player_Name" dataType="DT_WSTR" length="150" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="Player_ID_2" dataType="DT_WSTR" length="50" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="Player_Name_2" dataType="DT_WSTR" length="150" precision="0" scale="0" codePage="0"/&gt;&lt;referenceColumn name="Country_Code" dataType="DT_WSTR" length="50" precision="0" scale="0" codePage="0"/&gt;&lt;/referenceColumns&gt;&lt;/referenceMetadata&gt;</property>
+                <property
+                  containsID="true"
+                  dataType="System.String"
+                  description="Specifies the list of lineage identifiers that map to the parameters that the SQL statement in the SQLCommand property uses. Entries in the list are separated by semicolons."
+                  name="ParameterMap">#{Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[country_code]};#{Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[player_id]};#{Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[player_name]};#{Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[player2_id]};#{Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[player2_name]};</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the column code page to use when code page information is unavailable from the data source."
+                  name="DefaultCodePage">1258</property>
+                <property
+                  dataType="System.Boolean"
+                  description="Determines whether duplicate keys in the reference data should be treated as errors when full cache mode is used."
+                  name="TreatDuplicateKeysAsError">false</property>
+              </properties>
+              <connections>
+                <connection
+                  refId="Package\INSERT FACT\player.Connections[OleDbConnection]"
+                  connectionManagerID="Package.ConnectionManagers[DESKTOP-N3BIJHU\DEVELOP.BWF_FULL2]"
+                  connectionManagerRefId="Package.ConnectionManagers[DESKTOP-N3BIJHU\DEVELOP.BWF_FULL2]"
+                  description="Connection manager used to access lookup data."
+                  name="OleDbConnection" />
+              </connections>
+              <inputs>
+                <input
+                  refId="Package\INSERT FACT\player.Inputs[Lookup Input]"
+                  name="Lookup Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\INSERT FACT\player.Inputs[Lookup Input].Columns[player_id]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="player_id"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[player_id]">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table that a column joins."
+                          name="JoinToReferenceColumn">Player_ID</property>
+                        <property
+                          dataType="System.Null"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn" />
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\INSERT FACT\player.Inputs[Lookup Input].Columns[player_name]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="player_name"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[player_name]">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table that a column joins."
+                          name="JoinToReferenceColumn">Player_Name</property>
+                        <property
+                          dataType="System.Null"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn" />
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\INSERT FACT\player.Inputs[Lookup Input].Columns[player2_id]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="player2_id"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[player2_id]">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table that a column joins."
+                          name="JoinToReferenceColumn">Player_ID_2</property>
+                        <property
+                          dataType="System.Null"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn" />
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\INSERT FACT\player.Inputs[Lookup Input].Columns[player2_name]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="player2_name"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[player2_name]">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table that a column joins."
+                          name="JoinToReferenceColumn">Player_Name_2</property>
+                        <property
+                          dataType="System.Null"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn" />
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\INSERT FACT\player.Inputs[Lookup Input].Columns[country_code]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="country_code"
+                      lineageId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output].Columns[country_code]">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table that a column joins."
+                          name="JoinToReferenceColumn">Country_Code</property>
+                        <property
+                          dataType="System.Null"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn" />
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\INSERT FACT\player.Outputs[Lookup Match Output]"
+                  errorOrTruncationOperation="Lookup"
+                  exclusionGroup="1"
+                  name="Lookup Match Output"
+                  synchronousInputId="Package\INSERT FACT\player.Inputs[Lookup Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\INSERT FACT\player.Outputs[Lookup Match Output].Columns[Player_SK]"
+                      dataType="i4"
+                      errorOrTruncationOperation="Copy Column"
+                      lineageId="Package\INSERT FACT\player.Outputs[Lookup Match Output].Columns[Player_SK]"
+                      name="Player_SK"
+                      truncationRowDisposition="FailComponent">
+                      <properties>
+                        <property
+                          dataType="System.String"
+                          description="Specifies the column in the reference table from which a column is copied."
+                          name="CopyFromReferenceColumn">Player_SK</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\INSERT FACT\player.Outputs[Lookup No Match Output]"
+                  description="The Lookup output that handles rows with no matching entries in the reference dataset. Use this output when the NoMatchBehavior property is set to &quot;Send rows with no matching entries to the no match output.&quot;"
+                  exclusionGroup="1"
+                  name="Lookup No Match Output"
+                  synchronousInputId="Package\INSERT FACT\player.Inputs[Lookup Input]">
+                  <externalMetadataColumns />
+                </output>
+                <output
+                  refId="Package\INSERT FACT\player.Outputs[Lookup Error Output]"
+                  exclusionGroup="1"
+                  isErrorOut="true"
+                  name="Lookup Error Output"
+                  synchronousInputId="Package\INSERT FACT\player.Inputs[Lookup Input]">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\INSERT FACT\player.Outputs[Lookup Error Output].Columns[ErrorCode]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\player.Outputs[Lookup Error Output].Columns[ErrorCode]"
+                      name="ErrorCode"
+                      specialFlags="1" />
+                    <outputColumn
+                      refId="Package\INSERT FACT\player.Outputs[Lookup Error Output].Columns[ErrorColumn]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\player.Outputs[Lookup Error Output].Columns[ErrorColumn]"
+                      name="ErrorColumn"
+                      specialFlags="2" />
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+            <component
+              refId="Package\INSERT FACT\Sort"
+              componentClassID="Microsoft.Sort"
+              contactInfo="Sort;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+              description="Sorts input data in ascending or descending order when it cannot be sorted at its source. For example, sort sales data by 'customer id' before it is written to a flat file and delivered to another department. Note: We do not recommend this transformation for large data flows."
+              name="Sort"
+              version="1">
+              <properties>
+                <property
+                  dataType="System.Boolean"
+                  description="Indicates whether the Sort transformation removes rows with duplicate sort values."
+                  name="EliminateDuplicates">false</property>
+                <property
+                  dataType="System.Int32"
+                  description="Specifies the maximum number of threads to use for sorting."
+                  expressionType="Notify"
+                  name="MaximumThreads">-1</property>
+              </properties>
+              <inputs>
+                <input
+                  refId="Package\INSERT FACT\Sort.Inputs[Sort Input]"
+                  name="Sort Input">
+                  <inputColumns>
+                    <inputColumn
+                      refId="Package\INSERT FACT\Sort.Inputs[Sort Input].Columns[Player_SK]"
+                      cachedDataType="i4"
+                      cachedName="Player_SK"
+                      lineageId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[Player_SK]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">1</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\INSERT FACT\Sort.Inputs[Sort Input].Columns[draw_SK]"
+                      cachedDataType="i4"
+                      cachedName="draw_SK"
+                      lineageId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[draw_SK]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">2</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\INSERT FACT\Sort.Inputs[Sort Input].Columns[country_SK]"
+                      cachedDataType="i4"
+                      cachedName="country_SK"
+                      lineageId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[country_SK]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">3</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\INSERT FACT\Sort.Inputs[Sort Input].Columns[date_SK]"
+                      cachedDataType="i4"
+                      cachedName="date_SK"
+                      lineageId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[date_SK]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">4</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\INSERT FACT\Sort.Inputs[Sort Input].Columns[rank]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="rank"
+                      lineageId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[rank]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">5</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\INSERT FACT\Sort.Inputs[Sort Input].Columns[points]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="points"
+                      lineageId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[points]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">6</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\INSERT FACT\Sort.Inputs[Sort Input].Columns[tournaments_played]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="tournaments_played"
+                      lineageId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[tournaments_played]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">7</property>
+                      </properties>
+                    </inputColumn>
+                    <inputColumn
+                      refId="Package\INSERT FACT\Sort.Inputs[Sort Input].Columns[﻿uid]"
+                      cachedDataType="wstr"
+                      cachedLength="50"
+                      cachedName="﻿uid"
+                      lineageId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[﻿uid]">
+                      <properties>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the comparison options for character data."
+                          name="NewComparisonFlags">0</property>
+                        <property
+                          dataType="System.Int32"
+                          description="Specifies the sort order of the column."
+                          name="NewSortKeyPosition">8</property>
+                      </properties>
+                    </inputColumn>
+                  </inputColumns>
+                  <externalMetadataColumns />
+                </input>
+              </inputs>
+              <outputs>
+                <output
+                  refId="Package\INSERT FACT\Sort.Outputs[Sort Output]"
+                  isSorted="true"
+                  name="Sort Output">
+                  <outputColumns>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[Player_SK]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[Player_SK]"
+                      name="Player_SK"
+                      sortKeyPosition="1">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[Player_SK]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[draw_SK]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[draw_SK]"
+                      name="draw_SK"
+                      sortKeyPosition="2">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[draw_SK]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[country_SK]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[country_SK]"
+                      name="country_SK"
+                      sortKeyPosition="3">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[country_SK]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[date_SK]"
+                      dataType="i4"
+                      lineageId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[date_SK]"
+                      name="date_SK"
+                      sortKeyPosition="4">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[date_SK]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[rank]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[rank]"
+                      name="rank"
+                      sortKeyPosition="5">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[rank]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[points]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[points]"
+                      name="points"
+                      sortKeyPosition="6">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[points]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[tournaments_played]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[tournaments_played]"
+                      name="tournaments_played"
+                      sortKeyPosition="7">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[tournaments_played]}</property>
+                      </properties>
+                    </outputColumn>
+                    <outputColumn
+                      refId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[﻿uid]"
+                      dataType="wstr"
+                      length="50"
+                      lineageId="Package\INSERT FACT\Sort.Outputs[Sort Output].Columns[﻿uid]"
+                      name="﻿uid"
+                      sortKeyPosition="8">
+                      <properties>
+                        <property
+                          containsID="true"
+                          dataType="System.Int32"
+                          description="Specifies the lineage identifier of the input column that is associated with this output column."
+                          name="SortColumnId">#{Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1].Columns[﻿uid]}</property>
+                      </properties>
+                    </outputColumn>
+                  </outputColumns>
+                  <externalMetadataColumns />
+                </output>
+              </outputs>
+            </component>
+          </components>
+          <paths>
+            <path
+              refId="Package\INSERT FACT.Paths[Aggregate Output 1]"
+              endId="Package\INSERT FACT\Sort.Inputs[Sort Input]"
+              name="Aggregate Output 1"
+              startId="Package\INSERT FACT\Aggregate.Outputs[Aggregate Output 1]" />
+            <path
+              refId="Package\INSERT FACT.Paths[Flat File Source Output]"
+              endId="Package\INSERT FACT\player.Inputs[Lookup Input]"
+              name="Flat File Source Output"
+              startId="Package\INSERT FACT\Flat File Source.Outputs[Flat File Source Output]" />
+            <path
+              refId="Package\INSERT FACT.Paths[Lookup Match Output]"
+              endId="Package\INSERT FACT\draw.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\INSERT FACT\player.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\INSERT FACT.Paths[Lookup Match Output1]"
+              endId="Package\INSERT FACT\country.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\INSERT FACT\draw.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\INSERT FACT.Paths[Lookup Match Output2]"
+              endId="Package\INSERT FACT\date.Inputs[Lookup Input]"
+              name="Lookup Match Output"
+              startId="Package\INSERT FACT\country.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\INSERT FACT.Paths[Lookup Match Output3]"
+              endId="Package\INSERT FACT\Aggregate.Inputs[Aggregate Input 1]"
+              name="Lookup Match Output"
+              startId="Package\INSERT FACT\date.Outputs[Lookup Match Output]" />
+            <path
+              refId="Package\INSERT FACT.Paths[Sort Output]"
+              endId="Package\INSERT FACT\OLE DB Destination.Inputs[OLE DB Destination Input]"
+              name="Sort Output"
+              startId="Package\INSERT FACT\Sort.Outputs[Sort Output]" />
+          </paths>
+        </pipeline>
+      </DTS:ObjectData>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph">
+        <NodeLayout
+          Size="142.4,41.6"
+          Id="Package\INSERT FACT"
+          TopLeft="60,60" />
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\INSERT FACT">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="16" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:mssgm="clr-namespace:Microsoft.SqlServer.Graph.Model;assembly=Microsoft.SqlServer.Graph">
+        <NodeLayout
+          Size="151.2,41.6"
+          Id="Package\INSERT FACT\Flat File Source"
+          TopLeft="43.3095221094399,33.8843123170972" />
+        <NodeLayout
+          Size="106.4,41.6"
+          Id="Package\INSERT FACT\player"
+          TopLeft="336.333315257398,19.3666665702396" />
+        <NodeLayout
+          Size="112.8,41.6"
+          Id="Package\INSERT FACT\country"
+          TopLeft="653.928549972167,131.121567585522" />
+        <NodeLayout
+          Size="101.6,41.6"
+          Id="Package\INSERT FACT\draw"
+          TopLeft="623.214250284749,29.6705877036523" />
+        <NodeLayout
+          Size="97.6,41.6"
+          Id="Package\INSERT FACT\Sort"
+          TopLeft="363.214250866604,253.831369287454" />
+        <NodeLayout
+          Size="126.4,41.6"
+          Id="Package\INSERT FACT\Aggregate"
+          TopLeft="75.2380649336622,149.372546623856" />
+        <NodeLayout
+          Size="170.4,41.6"
+          Id="Package\INSERT FACT\OLE DB Destination"
+          TopLeft="608.119048838003,287.598038994712" />
+        <NodeLayout
+          Size="99.2,41.6"
+          Id="Package\INSERT FACT\date"
+          TopLeft="366.90473553258,135.250978698763" />
+        <EdgeLayout
+          Id="Package\INSERT FACT.Paths[Flat File Source Output]"
+          TopLeft="194.50952210944,54.6843123170972">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="141.823793147958,-14.5176457468576"
+              Start="0,0"
+              End="134.323793147958,-14.5176457468576">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="66.911896573979,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="66.911896573979,0"
+                    Point2="70.911896573979,0"
+                    Point3="70.911896573979,-4" />
+                  <mssgle:LineSegment
+                    End="70.911896573979,-10.5176457468576" />
+                  <mssgle:CubicBezierSegment
+                    Point1="70.911896573979,-10.5176457468576"
+                    Point2="70.911896573979,-14.5176457468576"
+                    Point3="74.911896573979,-14.5176457468576" />
+                  <mssgle:LineSegment
+                    End="134.323793147958,-14.5176457468576" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\INSERT FACT.Paths[Aggregate Output 1]"
+          TopLeft="138.438064933662,190.972546623856">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="273.576185932942,62.8588226635976"
+              Start="0,0"
+              End="273.576185932942,55.3588226635976">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,27.4294113317988" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,27.4294113317988"
+                    Point2="0,31.4294113317988"
+                    Point3="4,31.4294113317988" />
+                  <mssgle:LineSegment
+                    End="269.576185932942,31.4294113317988" />
+                  <mssgle:CubicBezierSegment
+                    Point1="269.576185932942,31.4294113317988"
+                    Point2="273.576185932942,31.4294113317988"
+                    Point3="273.576185932942,35.4294113317988" />
+                  <mssgle:LineSegment
+                    End="273.576185932942,55.3588226635976" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\INSERT FACT.Paths[Sort Output]"
+          TopLeft="460.814250866604,274.631369287454">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="147.3047979714,33.7666697072588"
+              Start="0,0"
+              End="139.8047979714,33.7666697072588">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="69.6523989856998,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="69.6523989856998,0"
+                    Point2="73.6523989856998,0"
+                    Point3="73.6523989856998,4" />
+                  <mssgle:LineSegment
+                    End="73.6523989856998,29.7666697072588" />
+                  <mssgle:CubicBezierSegment
+                    Point1="73.6523989856998,29.7666697072588"
+                    Point2="73.6523989856998,33.7666697072588"
+                    Point3="77.6523989856998,33.7666697072588" />
+                  <mssgle:LineSegment
+                    End="139.8047979714,33.7666697072588" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\INSERT FACT.Paths[Lookup Match Output3]"
+          TopLeft="366.90473553258,156.050978698763">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-165.266670598918,14.1215679250928"
+              Start="0,0"
+              End="-157.766670598918,14.1215679250928">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="-78.6333352994591,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-78.6333352994591,0"
+                    Point2="-82.6333352994591,0"
+                    Point3="-82.6333352994591,4" />
+                  <mssgle:LineSegment
+                    End="-82.6333352994591,10.1215679250928" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-82.6333352994591,10.1215679250928"
+                    Point2="-82.6333352994591,14.1215679250928"
+                    Point3="-86.6333352994591,14.1215679250928" />
+                  <mssgle:LineSegment
+                    End="-157.766670598918,14.1215679250928" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-130.824722018209,-17.609375,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\INSERT FACT.Paths[Lookup Match Output2]"
+          TopLeft="653.928549972167,153.986273142143">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-187.823814439586,0"
+              Start="0,0"
+              End="-180.323814439586,0">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="-180.323814439586,0" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-138.353293938543,5,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\INSERT FACT.Paths[Lookup Match Output1]"
+          TopLeft="674.014250284749,71.2705877036523">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="36.314299687418,59.8509798818697"
+              Start="0,0"
+              End="36.314299687418,52.3509798818697">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,25.9254899409349" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,25.9254899409349"
+                    Point2="0,29.9254899409349"
+                    Point3="4,29.9254899409349" />
+                  <mssgle:LineSegment
+                    End="32.314299687418,29.9254899409349" />
+                  <mssgle:CubicBezierSegment
+                    Point1="32.314299687418,29.9254899409349"
+                    Point2="36.314299687418,29.9254899409349"
+                    Point3="36.314299687418,33.9254899409349" />
+                  <mssgle:LineSegment
+                    End="36.314299687418,52.3509798818697" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="-30.034236875041,34.9254899409349,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\INSERT FACT.Paths[Lookup Match Output]"
+          TopLeft="442.733315257398,40.1666665702396">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="180.480935027351,10.3039211334127"
+              Start="0,0"
+              End="172.980935027351,10.3039211334127">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="86.2404675136755,0" />
+                  <mssgle:CubicBezierSegment
+                    Point1="86.2404675136755,0"
+                    Point2="90.2404675136755,0"
+                    Point3="90.2404675136755,4" />
+                  <mssgle:LineSegment
+                    End="90.2404675136755,6.3039211334127" />
+                  <mssgle:CubicBezierSegment
+                    Point1="90.2404675136755,6.3039211334127"
+                    Point2="90.2404675136755,10.3039211334127"
+                    Point3="94.2404675136755,10.3039211334127" />
+                  <mssgle:LineSegment
+                    End="172.980935027351,10.3039211334127" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <mssgm:EdgeLabel
+              BoundingBox="42.0490807949255,-17.609375,96.3827734375,11.609375"
+              RelativePosition="Any" />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\INSERT FACT\player">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:boolean">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string">[dbo].[DIM_PLAYER]</Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:int">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\INSERT FACT\country">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:boolean">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string">[dbo].[DIM_COUNTRY]</Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:int">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\INSERT FACT\draw">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:boolean">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string">[dbo].[DIM_DRAW]</Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:int">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <PipelineComponentMetadata
+    design-time-name="Package\INSERT FACT\date">
+    <Properties>
+      <Property>
+        <Name>OverwriteParamsSQLProp</Name>
+        <Value
+          type="q2:boolean">false</Value>
+      </Property>
+      <Property>
+        <Name>UsedTableName</Name>
+        <Value
+          type="q3:string">[dbo].[DIM_DATE]</Value>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q4:int">0</Value>
+      </Property>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>
